@@ -7,3 +7,12 @@
 -- [Wikipedia HSM page](https://en.wikipedia.org/wiki/Hardware_security_module)
 
 - HSMs provide both logical and physical protection of secret materials, including cryptographic keys, from disclosure, non-authorized use, and potential adversaries
+
+## Python cryptography module
+
+- Start with [sign](https://github.com/pyca/cryptography/blob/d54d67353b5384bee303024cbc55b1392a87ee6d/src/cryptography/x509/base.py#L967) method.
+
+- [create_x509_certificate](https://github.com/pyca/cryptography/blob/d54d67353b5384bee303024cbc55b1392a87ee6d/src/rust/src/x509/certificate.rs#L887)
+
+- [sign_data](https://github.com/pyca/cryptography/blob/main/src/rust/src/x509/sign.rs#L283)
+- PrivateKey implementations [RSAPrivateKey.sign](https://github.com/pyca/cryptography/blob/d54d67353b5384bee303024cbc55b1392a87ee6d/src/cryptography/hazmat/primitives/asymmetric/rsa.py#L38)
