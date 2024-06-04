@@ -9,6 +9,14 @@
 
 [django-ca introduction](https://django-ca.readthedocs.io/en/latest/cli/intro.html)
 
+- Set up a secure local certificate authority in just a few minutes.
+- Certificate revocation via CRLs and OCSP.
+- Certificate issuance via ACMEv2, command line, web interface or REST API.
+- Management via command line and/or via Django’s admin interface.
+- Get email notifications about certificates about to expire.
+- Written in Python 3.9+, Django 4.2+ and cryptography 42+.
+
+
 ## HSM
 
 > A hardware security module (HSM) is a physical computing device that safeguards and manages secrets (most importantly [digital keys](https://en.wikipedia.org/wiki/Digital_keys)), performs [encryption](https://en.wikipedia.org/wiki/Encryption) and decryption functions for [digital signatures](https://en.wikipedia.org/wiki/Digital_signature), [strong authentication](https://en.wikipedia.org/wiki/Strong_authentication) and other cryptographic functions.[[1]](https://en.wikipedia.org/wiki/Hardware_security_module#cite_note-1) These modules traditionally come in the form of a plug-in card (so called internal HSM) or an external device that attaches directly to a [computer](https://en.wikipedia.org/wiki/Computer) or [network server](https://en.wikipedia.org/wiki/Server_(computing)) (so called network HSM).
