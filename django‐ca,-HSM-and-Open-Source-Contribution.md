@@ -16,6 +16,8 @@
 - Get email notifications about certificates about to expire.
 - Written in Python 3.9+, Django 4.2+ and cryptography 42+.
 
+[Open PR for HSM](https://github.com/mathiasertl/django-ca/pull/139)
+
 
 ## HSM
 
