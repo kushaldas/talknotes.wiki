@@ -3,9 +3,9 @@
 [2001, Edward black's book](https://en.wikipedia.org/wiki/IBM_and_the_Holocaust)
 Machine-tabulated census data greatly expanded the estimated number of Jews in Germany by identifying individuals with only one or a few Jewish ancestors. Previous estimates of 400,000 to 600,000 were abandoned for a new estimate of 2 million Jews in the nation of 65 million
 
-## amsterdam civil registry office bombing
+## Amsterdam civil registry office bombing
 
-27 March 1943, The **1943 bombing of the Amsterdam civil registry office** was an attempt by members of the [Dutch resistance](https://en.wikipedia.org/wiki/Dutch_resistance "Dutch resistance") to destroy the [Amsterdam](https://en.wikipedia.org/wiki/Amsterdam "Amsterdam") [civil registry](https://en.wikipedia.org/wiki/Civil_registry "Civil registry") (_bevolkingsregister_), in order to prevent the [German occupiers](https://en.wikipedia.org/wiki/Netherlands_in_World_War_II "Netherlands in World War II") from identifying [Jews](https://en.wikipedia.org/wiki/Jews "Jews") and others marked for persecution, arrest or forced labour.
+27 March 1943, The [1943 bombing of the Amsterdam civil registry office](https://en.wikipedia.org/wiki/1943_bombing_of_the_Amsterdam_civil_registry_office) was an attempt by members of the [Dutch resistance](https://en.wikipedia.org/wiki/Dutch_resistance "Dutch resistance") to destroy the [Amsterdam](https://en.wikipedia.org/wiki/Amsterdam "Amsterdam") [civil registry](https://en.wikipedia.org/wiki/Civil_registry "Civil registry") (_bevolkingsregister_), in order to prevent the [German occupiers](https://en.wikipedia.org/wiki/Netherlands_in_World_War_II "Netherlands in World War II") from identifying [Jews](https://en.wikipedia.org/wiki/Jews "Jews") and others marked for persecution, arrest or forced labour.
 
 ## We kill based on metadata
 
