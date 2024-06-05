@@ -33,6 +33,6 @@ https://doublepulsar.com/recall-stealing-everything-youve-ever-typed-or-viewed-o
 
 https://www.theverge.com/2023/4/21/23692580/mullvad-vpn-raid-sweden-police
 
-## PyPI less IP blog post
+## PyPI less IP data blog post
 
 https://blog.pypi.org/posts/2023-05-26-reducing-stored-ip-data/
