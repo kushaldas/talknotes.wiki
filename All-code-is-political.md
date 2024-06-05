@@ -1,0 +1,38 @@
+## IBM and the Holocaust
+
+[2001, Edward black's book](https://en.wikipedia.org/wiki/IBM_and_the_Holocaust)
+Machine-tabulated census data greatly expanded the estimated number of Jews in Germany by identifying individuals with only one or a few Jewish ancestors. Previous estimates of 400,000 to 600,000 were abandoned for a new estimate of 2 million Jews in the nation of 65 million
+
+## amsterdam civil registry office bombing
+
+27 March 1943, The **1943 bombing of the Amsterdam civil registry office** was an attempt by members of the [Dutch resistance](https://en.wikipedia.org/wiki/Dutch_resistance "Dutch resistance") to destroy the [Amsterdam](https://en.wikipedia.org/wiki/Amsterdam "Amsterdam") [civil registry](https://en.wikipedia.org/wiki/Civil_registry "Civil registry") (_bevolkingsregister_), in order to prevent the [German occupiers](https://en.wikipedia.org/wiki/Netherlands_in_World_War_II "Netherlands in World War II") from identifying [Jews](https://en.wikipedia.org/wiki/Jews "Jews") and others marked for persecution, arrest or forced labour.
+
+## We kill based on metadata
+
+https://abcnews.go.com/blogs/headlines/2014/05/ex-nsa-chief-we-kill-people-based-on-metadata . Michael Hayden
+
+## Drone papers
+
+https://theintercept.com/drone-papers/ The Intercept has obtained a cache of secret documents detailing the inner workings of the U.S. military’s assassination program in Afghanistan, Yemen, and Somalia. 
+
+## Israel's lavender AI usage in Palestine
+
+https://www.theverge.com/2024/4/4/24120352/israel-lavender-artificial-intelligence-gaza-ai## Lavender, an artificial intelligence tool developed for the war, marked 37,000 Palestinians as suspected Hamas operatives. Israel’s military has been using artificial intelligence to help choose its bombing targets in Gaza, sacrificing accuracy in favor of speed and killing thousands of civilians in the process.
+
+“merely tools for analysts in the target identification process.” to CNN 
+
+## Tor Project blog post
+
+https://blog.torproject.org/surveillance-as-a-service-global-impact-of-israeli-defense-technologies-on-privacy-human-rights/
+
+## Recall AI
+
+https://doublepulsar.com/recall-stealing-everything-youve-ever-typed-or-viewed-on-your-own-windows-pc-is-now-possible-da3e12e9465e
+
+## Mullvad VPN office raid
+
+https://www.theverge.com/2023/4/21/23692580/mullvad-vpn-raid-sweden-police
+
+## PyPI less IP blog post
+
+https://blog.pypi.org/posts/2023-05-26-reducing-stored-ip-data/
