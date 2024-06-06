@@ -1,6 +1,6 @@
 ## IBM and the Holocaust
 
-[2001, Edward black's book](https://en.wikipedia.org/wiki/IBM_and_the_Holocaust)
+[2001, Edwind Black's book](https://en.wikipedia.org/wiki/IBM_and_the_Holocaust)
 Machine-tabulated census data greatly expanded the estimated number of Jews in Germany by identifying individuals with only one or a few Jewish ancestors. Previous estimates of 400,000 to 600,000 were abandoned for a new estimate of 2 million Jews in the nation of 65 million
 
 ## Amsterdam civil registry office bombing
