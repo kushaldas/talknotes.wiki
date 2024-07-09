@@ -15,6 +15,14 @@ https://abcnews.go.com/blogs/headlines/2014/05/ex-nsa-chief-we-kill-people-based
 
 https://theintercept.com/drone-papers/ The Intercept has obtained a cache of secret documents detailing the inner workings of the U.S. military’s assassination program in Afghanistan, Yemen, and Somalia. 
 
+## How Russia Took Over Ukraine’s Internet in Occupied Territories
+
+From [the article](https://www.nytimes.com/interactive/2022/08/09/technology/ukraine-internet-russia-censorship.html)
+
+> Several weeks after taking over [Ukraine’s southern port city of Kherson](https://www.nytimes.com/2022/03/02/world/europe/kherson-ukraine-russia.html), Russian soldiers arrived at the offices of local internet service providers and ordered them to give up control of their networks.
+“They came to them and put guns to their head and just said, ‘Do this,’” said Maxim Smelyanets, who owns an internet provider that operates in the area and is based in Kyiv. “They did that step by step for each company.”
+Russian authorities then rerouted mobile and internet data from Kherson through Russian networks, government and industry officials said. They blocked access to Facebook, Instagram and Twitter, as well as to Ukrainian news websites and other sources of independent information. Then they shut off Ukrainian cellular networks, forcing Kherson’s residents to use Russian mobile service providers instead.
+
 ## Israel's lavender AI usage in Palestine
 
 https://www.theverge.com/2024/4/4/24120352/israel-lavender-artificial-intelligence-gaza-ai## Lavender, an artificial intelligence tool developed for the war, marked 37,000 Palestinians as suspected Hamas operatives. Israel’s military has been using artificial intelligence to help choose its bombing targets in Gaza, sacrificing accuracy in favor of speed and killing thousands of civilians in the process.
